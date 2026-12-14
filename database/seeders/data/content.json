@@ -1,0 +1,514 @@
+{
+ "settings": {
+  "company_name": "Al Amari General Contracting Co. L.L.C",
+  "company_short": "AACC",
+  "tagline": "General Contracting · Industrial Construction · Manpower & Equipment Services",
+  "country": "Kingdom of Saudi Arabia",
+  "cr_number": "7007180289",
+  "address": "",
+  "phone": "",
+  "email": "",
+  "hours": "",
+  "map_embed": "",
+  "notify_email": "",
+  "intro": "AACC (Al Amari General Contracting Co. L.L.C) is a Saudi general contractor and a leading provider of manpower supply, delivering civil, electrical & instrument, mechanical, piping, steel structure, electro-mechanical and industrial construction works.",
+  "intro_2": "Our experience allows us to understand each client's requirements quickly and to deliver within demanding timeframes. Every day we match construction and industrial projects with skilled, qualified professionals, so our clients can focus on their core work.",
+  "intro_3": "Qualified managers, engineers and staff prepare tenders, manage and execute every awarded project. They are supported by experienced supervisors, foremen, skilled workers and labourers who work to the client's schedule, under quality control systems monitored by our QA/QC department against client specifications.",
+  "intro_4": "Our goal is to be part of the construction and infrastructure development of the Kingdom of Saudi Arabia. By continually improving service quality against the requirements of global standards, AACC has the capability to execute simultaneous projects at one time.",
+  "mission": "To provide our clients with the highest quality services, on time and within an affordable budget, by building a partnership with every customer and executing our projects professionally and to the highest quality standards.",
+  "vision": "To achieve customer satisfaction by providing cost-effective, outstanding services with highly qualified manpower.",
+  "expertise": "Management, Quality, Safety & Construction\nOperations & Maintenance Industrial Construction\nIndustrial Maintenance & Services\nCivil Construction\nElectrical & Instrument Works\nHVAC\nAluminum Cladding & Fiber Glass Insulation, Tank Erection\nInterior Works\nPiping, Welding & Steel Structure",
+  "manpower_note": "We also supply all-category manpower for civil, structure, piping, mechanical and electrical & instrument disciplines."
+ },
+ "hero": [
+  {
+   "kicker": "Kingdom of Saudi Arabia",
+   "title": "Built for\nindustrial",
+   "title_outline": "scale.",
+   "text": "General contracting, industrial construction and qualified manpower — delivered by AACC with the people, discipline and pace that complex projects demand.",
+   "button_label": "Explore our services",
+   "button_url": "/services",
+   "image": "assets/img/refinery-night.jpg",
+   "image_position": "center 40%",
+   "tab_title": "General Contracting",
+   "tab_text": "Management, quality, safety & construction"
+  },
+  {
+   "kicker": "Industrial construction",
+   "title": "Industrial\nworks,",
+   "title_outline": "delivered.",
+   "text": "Operations & maintenance industrial construction — civil, mechanical, electrical & instrument, piping and steel structure works, executed under QA/QC control.",
+   "button_label": "Industrial construction",
+   "button_url": "/services/industrial-construction",
+   "image": "assets/img/pipe-rack.jpg",
+   "image_position": "center 50%",
+   "tab_title": "Industrial Construction",
+   "tab_text": "Operations & maintenance industrial works"
+  },
+  {
+   "kicker": "Manpower & equipment",
+   "title": "Qualified\npeople.",
+   "title_outline": "Every trade.",
+   "text": "38 manpower categories in seven workforce groups — including Aramco Approved and Non-Aramco personnel and TUV-certified operators, riggers and scaffolders.",
+   "button_label": "Manpower categories",
+   "button_url": "/manpower",
+   "image": "assets/img/welder-torch.jpg",
+   "image_position": "center 35%",
+   "tab_title": "Manpower & Equipment",
+   "tab_text": "38 trade & professional categories"
+  }
+ ],
+ "services": [
+  {
+   "title": "General Contracting",
+   "slug": "general-contracting",
+   "group": "Contracting",
+   "icon": "general-contracting",
+   "short": "Management, quality, safety and construction delivered under one accountable contractor.",
+   "intro": "From tender preparation through execution, AACC manages construction scopes end-to-end with its own managers, engineers, supervisors and QA/QC and safety staff.",
+   "scope": "Tender preparation and estimating\nProject management and planning\nSite supervision and coordination\nQuality assurance and quality control\nHealth, safety and work permit management\nDocument and material control",
+   "capabilities": "Managers and engineers for all disciplines\nQA/QC managers, supervisors and inspectors\nSafety managers, supervisors, officers and trainers\nDocument and material controllers",
+   "image": "assets/img/engineers-drawings.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Industrial Construction",
+   "slug": "industrial-construction",
+   "group": "Contracting",
+   "icon": "industrial-construction",
+   "short": "Operations & maintenance industrial construction for process and production facilities.",
+   "intro": "AACC supports industrial facilities with multi-discipline construction teams covering civil, mechanical, piping, steel structure and electro-mechanical works.",
+   "scope": "Operations and maintenance construction\nElectro-mechanical installation\nStructural and piping erection\nEquipment erection\nCoating and surface preparation\nTesting and commissioning support",
+   "capabilities": "Multi-discipline supervisors and foremen\nPipe fitters, fabricators and welders\nErectors, iron workers and riggers\nCoating crew supervisors and applicators",
+   "image": "assets/img/plant-steel.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Manpower Supply",
+   "slug": "manpower-supply",
+   "group": "Manpower & Equipment",
+   "icon": "manpower-supply",
+   "short": "Qualified professionals and skilled trades matched to construction and industrial projects.",
+   "intro": "Manpower supply is at the heart of AACC. We match projects with qualified professionals and skilled trades across every construction discipline, including Aramco Approved and TUV-certified categories.",
+   "scope": "Management and engineering staff\nSafety and quality professionals\nElectrical and instrumentation trades\nMechanical and piping trades\nCivil and construction trades\nEquipment operators, riggers and drivers",
+   "capabilities": "Aramco Approved and Non-Aramco categories\nTUV-certified operators, riggers and scaffolders\nAll-discipline supervisors and foremen\nCivil, structure, piping, mechanical and E&I manpower",
+   "image": "assets/img/crew-walking.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Equipment Services",
+   "slug": "equipment-services",
+   "group": "Manpower & Equipment",
+   "icon": "equipment-services",
+   "short": "Equipment services supported by certified operators, riggers and mechanics.",
+   "intro": "AACC supports project equipment needs with certified operators for all equipment, qualified riggers, drivers and diesel mechanics. Equipment availability is confirmed per project on request.",
+   "scope": "Operators for all equipment\nRigging and lifting crews (Rigger I, II & III)\nDrivers\nDiesel mechanics\nEquipment support on request",
+   "capabilities": "Operators: Aramco Approved & TUV\nRiggers I, II & III: Aramco Approved & TUV\nDiesel and A/C mechanics\nEquipment list available on request",
+   "image": "assets/img/equipment-fleet.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Civil Construction",
+   "slug": "civil-construction",
+   "group": "Construction",
+   "icon": "civil-construction",
+   "short": "Foundations, concrete, masonry and building works for industrial sites.",
+   "intro": "Civil teams covering the structural and building scopes that every industrial project starts with.",
+   "scope": "Concrete and foundation works\nSteel fixing and formwork\nBlock work and plastering\nPlumbing\nCarpentry\nSite and building works",
+   "capabilities": "Carpenters and steel fixers\nMasons (block & plaster)\nPlumbers\nCivil supervisors and foremen",
+   "image": "assets/img/civil-foundation.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Mechanical Works",
+   "slug": "mechanical-works",
+   "group": "Construction",
+   "icon": "mechanical-works",
+   "short": "Electro-mechanical installation, equipment erection and mechanical services.",
+   "intro": "Mechanical and electro-mechanical works delivered by experienced erectors, fitters, welders and mechanics.",
+   "scope": "Electro-mechanical installation\nMechanical equipment erection\nTank erection\nRTR lamination\nDiesel and A/C mechanical works",
+   "capabilities": "Erectors and iron workers\nRTR laminators (Aramco Approved)\nDiesel mechanics\nA/C mechanics",
+   "image": "assets/img/welder-blue.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Electrical & Instrumentation",
+   "slug": "electrical-instrumentation",
+   "group": "Construction",
+   "icon": "electrical-instrumentation",
+   "short": "Cable laying, termination, panel installation, testing & commissioning.",
+   "intro": "Electrical and instrument works carried out by cable terminators, electricians and technicians for all disciplines.",
+   "scope": "Cable laying\nCable termination\nPanel installation\nTesting and commissioning",
+   "capabilities": "Cable terminators (E&I)\nElectricians\nTechnicians (all disciplines)\nE&I supervisors and QC inspectors",
+   "image": "assets/img/ei-substation.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Piping & Welding",
+   "slug": "piping-welding",
+   "group": "Construction",
+   "icon": "piping-welding",
+   "short": "Pipe fabrication, fitting and qualified welding including CS, SS, Inconel and P91.",
+   "intro": "Piping teams combining pipe fitters and fabricators with welders qualified in 3G and 4G positions across carbon steel, stainless steel, Inconel and P91.",
+   "scope": "Pipe fabrication\nPipe fitting and erection\nWelding: 3G, 4G\nMaterials: CS, SS, Inconel, P91\nSand blasting and coating",
+   "capabilities": "Pipe fitters & fabricators\nWelders 3G / 4G (CS, SS, Inconel, P91)\nSand blasters\nCoating crew supervisors and applicators",
+   "image": "assets/img/welder-pipe.jpg",
+   "on_home": true
+  },
+  {
+   "title": "Steel Structure",
+   "slug": "steel-structure",
+   "group": "Construction",
+   "icon": "steel-structure",
+   "short": "Fabrication and erection of structural steel with rigging and scaffolding support.",
+   "intro": "Structural steel erection supported by iron workers, erectors, riggers and TUV-certified scaffolders.",
+   "scope": "Steel structure erection\nIron works\nRigging and lifting\nScaffolding",
+   "capabilities": "Erectors and iron workers\nRiggers I, II & III (Aramco Approved & TUV)\nScaffolders (TUV)\nWelders and fabricators",
+   "image": "assets/img/crane-steel.jpg",
+   "on_home": false
+  },
+  {
+   "title": "HVAC",
+   "slug": "hvac",
+   "group": "Building Systems",
+   "icon": "hvac",
+   "short": "Duct installation, insulation, accessories, testing & commissioning.",
+   "intro": "Heating, ventilation and air-conditioning works from installation through to commissioning.",
+   "scope": "Duct installation\nInsulation\nAccessories\nTesting and commissioning",
+   "capabilities": "A/C mechanics\nTechnicians (all disciplines)\nInsulation crews\nHVAC supervisors",
+   "image": "assets/img/hvac-ductwork.jpg",
+   "on_home": false
+  },
+  {
+   "title": "Industrial Maintenance",
+   "slug": "industrial-maintenance",
+   "group": "Building Systems",
+   "icon": "industrial-maintenance",
+   "short": "Industrial maintenance and services for operating facilities.",
+   "intro": "Maintenance and services support for operating industrial facilities, staffed with safety, permit and trade personnel.",
+   "scope": "Industrial maintenance and services\nMechanical and electrical maintenance support\nScaffolding\nCoating and surface preparation\nWork permit receiving",
+   "capabilities": "Work permit receivers (Aramco Approved & Non-Aramco)\nScaffolders (TUV)\nTechnicians and mechanics\nSafety officers",
+   "image": "assets/img/scaffold-column.jpg",
+   "on_home": false
+  },
+  {
+   "title": "Aluminum Cladding & Insulation",
+   "slug": "cladding-insulation",
+   "group": "Building Systems",
+   "icon": "cladding-insulation",
+   "short": "Aluminum cladding, fiberglass insulation and tank erection.",
+   "intro": "Cladding and insulation works protecting tanks, piping and equipment, together with tank erection.",
+   "scope": "Aluminum cladding\nFiberglass insulation\nTank erection",
+   "capabilities": "Insulation and cladding crews\nErectors\nScaffolders (TUV)\nSupervisors and foremen",
+   "image": "assets/img/tank-cladding.jpg",
+   "on_home": false
+  },
+  {
+   "title": "Interior Works",
+   "slug": "interior-works",
+   "group": "Building Systems",
+   "icon": "interior-works",
+   "short": "Painting, ceiling and partition works and raised flooring installation.",
+   "intro": "Interior works for industrial and commercial buildings, from finishes to raised access floors.",
+   "scope": "Painting works\nCeiling and partition\nRaised flooring installation",
+   "capabilities": "Painters and coating applicators\nCarpenters\nSupervisors and foremen\nHelpers",
+   "image": "assets/img/interior-fitout.jpg",
+   "on_home": false
+  }
+ ],
+ "manpower": [
+  {
+   "title": "Management & Engineering",
+   "slug": "management",
+   "image": "assets/img/engineers-drawings.jpg",
+   "roles": [
+    {
+     "name": "Engineer — All Disciplines",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Supervisor — All Disciplines",
+     "qualifier": ""
+    },
+    {
+     "name": "Foreman — All Disciplines",
+     "qualifier": ""
+    },
+    {
+     "name": "Document Controller",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Material Controller",
+     "qualifier": ""
+    },
+    {
+     "name": "Secretary",
+     "qualifier": ""
+    }
+   ]
+  },
+  {
+   "title": "Safety & Quality",
+   "slug": "safety-quality",
+   "image": "assets/img/pipe-rack.jpg",
+   "roles": [
+    {
+     "name": "Safety Manager",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Safety Supervisor",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Safety Officer",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Safety Trainer",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "QA Manager",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "QC Manager",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "QC Supervisor — All Disciplines",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "QC Inspector — All Disciplines",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Work Permit Receiver",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    }
+   ]
+  },
+  {
+   "title": "Electrical & Instrumentation",
+   "slug": "electrical",
+   "image": "assets/img/ei-substation.jpg",
+   "roles": [
+    {
+     "name": "Cable Terminator (Electrical & Instrument)",
+     "qualifier": ""
+    },
+    {
+     "name": "Electrician",
+     "qualifier": ""
+    },
+    {
+     "name": "Technician — All Disciplines",
+     "qualifier": ""
+    }
+   ]
+  },
+  {
+   "title": "Mechanical & Piping",
+   "slug": "mechanical",
+   "image": "assets/img/welder-pipe.jpg",
+   "roles": [
+    {
+     "name": "Welder — 3G, 4G · CS, SS, Inconel, P91",
+     "qualifier": ""
+    },
+    {
+     "name": "Pipe Fitter & Fabricator",
+     "qualifier": ""
+    },
+    {
+     "name": "Erector",
+     "qualifier": ""
+    },
+    {
+     "name": "Iron Worker",
+     "qualifier": ""
+    },
+    {
+     "name": "RTR Laminator",
+     "qualifier": "Aramco Approved"
+    },
+    {
+     "name": "Diesel Mechanic",
+     "qualifier": ""
+    },
+    {
+     "name": "A/C Mechanic",
+     "qualifier": ""
+    }
+   ]
+  },
+  {
+   "title": "Civil & Construction",
+   "slug": "civil",
+   "image": "assets/img/civil-foundation.jpg",
+   "roles": [
+    {
+     "name": "Carpenter",
+     "qualifier": ""
+    },
+    {
+     "name": "Steel Fixer",
+     "qualifier": ""
+    },
+    {
+     "name": "Mason — Block & Plaster",
+     "qualifier": ""
+    },
+    {
+     "name": "Plumber",
+     "qualifier": ""
+    },
+    {
+     "name": "Scaffolder",
+     "qualifier": "TUV"
+    },
+    {
+     "name": "Coating Crew Supervisor",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Coating Applicator",
+     "qualifier": "Aramco Approved & Non-Aramco"
+    },
+    {
+     "name": "Sand Blaster",
+     "qualifier": ""
+    }
+   ]
+  },
+  {
+   "title": "Equipment Operators & Drivers",
+   "slug": "operators",
+   "image": "assets/img/equipment-fleet.jpg",
+   "roles": [
+    {
+     "name": "Operator — All Equipment",
+     "qualifier": "Aramco Approved & TUV"
+    },
+    {
+     "name": "Rigger I, II & III",
+     "qualifier": "Aramco Approved & TUV"
+    },
+    {
+     "name": "Driver",
+     "qualifier": ""
+    }
+   ]
+  },
+  {
+   "title": "Skilled & General Workforce",
+   "slug": "general",
+   "image": "assets/img/crew-walking.jpg",
+   "roles": [
+    {
+     "name": "Helper",
+     "qualifier": ""
+    },
+    {
+     "name": "Cleaner",
+     "qualifier": ""
+    }
+   ]
+  }
+ ],
+ "clients": [
+  {
+   "name": "Saudi Aramco",
+   "logo": "assets/img/clients/saudi-aramco.png"
+  },
+  {
+   "name": "Samsung",
+   "logo": "assets/img/clients/samsung.png"
+  },
+  {
+   "name": "Hyundai Engineering & Construction",
+   "logo": "assets/img/clients/hyundai-ec.png"
+  },
+  {
+   "name": "Hyundai Engineering Co., Ltd.",
+   "logo": "assets/img/clients/hyundai-engineering.png"
+  },
+  {
+   "name": "Larsen & Toubro",
+   "logo": "assets/img/clients/larsen-toubro.png"
+  },
+  {
+   "name": "Doosan",
+   "logo": "assets/img/clients/doosan.png"
+  },
+  {
+   "name": "SK Engineering & Construction",
+   "logo": "assets/img/clients/sk-ec.png"
+  },
+  {
+   "name": "GS Engineering & Construction",
+   "logo": "assets/img/clients/gs-ec.png"
+  },
+  {
+   "name": "POSCO E&C",
+   "logo": "assets/img/clients/posco-ec.png"
+  },
+  {
+   "name": "Daelim",
+   "logo": "assets/img/clients/daelim.png"
+  },
+  {
+   "name": "Daewoo E&C",
+   "logo": "assets/img/clients/daewoo-ec.png"
+  },
+  {
+   "name": "Samyoung Corporation",
+   "logo": "assets/img/clients/samyoung.png"
+  },
+  {
+   "name": "Kumyang",
+   "logo": "assets/img/clients/kumyang.png"
+  },
+  {
+   "name": "Gusan",
+   "logo": "assets/img/clients/gusan.png"
+  },
+  {
+   "name": "Daeah E&C",
+   "logo": "assets/img/clients/daeah-ec.png"
+  },
+  {
+   "name": "Samjin Industrial & Steel Structure",
+   "logo": "assets/img/clients/samjin.png"
+  }
+ ],
+ "features": [
+  {
+   "title": "Qualified leadership",
+   "text": "Managers, engineers and staff experienced in tendering, managing and executing awarded projects."
+  },
+  {
+   "title": "Skilled site teams",
+   "text": "Experienced supervisors, foremen, skilled workers and labourers who work to the client's completion schedule."
+  },
+  {
+   "title": "QA/QC controlled",
+   "text": "Work is monitored by our QA/QC department against each client's specifications."
+  },
+  {
+   "title": "Approved personnel",
+   "text": "Safety, quality, engineering and trade categories available as Aramco Approved and Non-Aramco; operators, riggers and scaffolders with TUV certification."
+  },
+  {
+   "title": "Simultaneous projects",
+   "text": "The organisational capacity to execute several projects at the same time."
+  },
+  {
+   "title": "Responsive mobilisation",
+   "text": "We understand requirements quickly and provide the right people within limited timeframes."
+  }
+ ]
+}
